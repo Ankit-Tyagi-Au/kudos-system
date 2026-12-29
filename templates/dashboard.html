@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="card">
+  <h2>Give kudos</h2>
+  <form id="kudos-form">
+    <label>Colleague
+      <select name="recipient_id" id="recipient" required><option value="">Choose a colleague</option></select>
+    </label>
+    <label>Message
+      <textarea name="message" id="message" maxlength="500" rows="3" required placeholder="Say thanks in your own words"></textarea>
+    </label>
+    <div class="row"><span id="counter">0 / 500</span><button type="submit">Send kudos</button></div>
+    <p id="form-message" class="message" role="alert"></p>
+  </form>
+</section>
+<section>
+  <h2>Recent kudos</h2>
+  <div id="feed"></div>
+  <button id="load-more" type="button" hidden>Load more</button>
+</section>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}Moderation - Kudos{% endblock %}
+{% block content %}
+<section>
+  <h2>Moderation</h2>
+  <label>Show
+    <select id="status-filter">
+      <option value="all">All</option>
+      <option value="visible">Visible</option>
+      <option value="hidden">Hidden</option>
+      <option value="deleted">Deleted</option>
+    </select>
+  </label>
+  <p id="form-message" class="message" role="alert"></p>
+  <div id="mod-list"></div>
+</section>
+{% endblock %}
