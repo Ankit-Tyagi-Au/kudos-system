@@ -3,7 +3,7 @@
 **Project:** Kudos feature for the internal employee portal
 **Author / Architect:** Ankit Tyagi
 **Status:** Approved
-**Repository:** (add public repository link here after pushing)
+**Repository:** https://github.com/Ankit-Tyagi-Au/kudos-system
 
 ## 1. Source Request
 
